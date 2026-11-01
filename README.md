@@ -1,4 +1,4 @@
-# Volt (volt-io)
+# Volt
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,99 +64,141 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Volt is a London-headquartered real-time payments company that operates a global account-to-account (A2A) "pay by bank" network built on open banking rails. Founded in 2019 and FCA-authorised in its home market of the United Kingdom, Volt connects merchants and PSPs to bank-initiated payments across the UK (Faster Payments / Open Banking under PSD2), Europe (SEPA), Brazil (Pix), Australia (PayTo), and other real-time schemes through a single API — so shoppers pay directly from their bank account without cards.
+Volt is a London-headquartered real-time payments company that operates a global account-to-account (A2A) "pay by bank" network built on open banking rails. Founded in 2019, Volt connects merchants to bank-initiated payments across the UK (Faster Payments / Open Banking under PSD2), Europe (SEPA), Brazil (Pix), Australia (PayTo), and other real-time schemes through a single API, so shoppers pay directly from their bank account without cards. Its platform spans payment initiation, refunds, payouts, recurring payments (mandates / variable recurring payments), Volt Accounts and virtual IBANs for settlement and collections, account verification (confirmation of payee), and reconciliation reporting. Volt sells to merchants and PSPs across ecommerce, travel, gaming, iGaming and financial services, and is FCA-authorised in its home market of the United Kingdom. Volt ships a genuine, API-native developer surface: a public developer portal and OpenAPI-backed API reference at docs.volt.io, a single production gateway host (gateway.volt.io) with a sandbox, OAuth2 authentication, and webhooks for asynchronous payment events. The docs.volt.io API reference renders schemas server-side, but Volt publishes a real OpenAPI 3.0.1 definition for its Accounts API (virtual IBANs, named accounts, settlement) in the github.com/volt-io/volt-io-accounts repository, and ships first-party mobile checkout SDKs (iOS/Android) plus e-commerce plugins in the same GitHub organization.
 
-**APIs.json:** [https://raw.githubusercontent.com/api-evangelist/volt-io/refs/heads/main/apis.yml](https://raw.githubusercontent.com/api-evangelist/volt-io/refs/heads/main/apis.yml)
+**Areas:** Payments · United Kingdom · Open Banking · Account-to-Account · Real-Time Payments · Payment Initiation · Payouts · Recurring Payments · Cross-Border · Pay by Bank
 
-## Tags
+## Volt on APIs.io
 
-- Payments
-- United Kingdom
-- Open Banking
-- Account-to-Account
-- Real-Time Payments
-- Payment Initiation
-- Payouts
-- Recurring Payments
-- Cross-Border
-- Pay by Bank
+Everything profiled for Volt is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/volt-io/](https://apis.io/providers/volt-io/)** — or go straight to one of the APIs or properties below.
 
-## Timestamps
+### APIs (12)
 
-- **Created:** 2026-07-24
-- **Modified:** 2026-07-24
+- [Volt Payments API](https://apis.io/apis/volt-io/volt-payments-api/) — Volt's Global Payments API initiates account-to-account (pay by bank) payments across open-banking and real-time schemes (UK Faster Payments, SEPA, Pix,…
+- [Volt Mandates API](https://apis.io/apis/volt-io/volt-mandates-api/) — The Mandates API manages recurring account-to-account payments, including variable recurring payments (VRP) and mandate lifecycle, letting merchants set up…
+- [Volt Verify API](https://apis.io/apis/volt-io/volt-verify-api/) — The Verify (Account Identification) API confirms bank account ownership and details before payment, supporting confirmation-of-payee style checks to reduce…
+- [Volt Reporting API](https://apis.io/apis/volt-io/volt-reporting-api/) — The Reporting (Reporter) API exposes transaction, settlement and reconciliation data so merchants can retrieve reports on payments, payouts and account…
+- [Volt Authentication API](https://apis.io/apis/volt-io/volt-authentication-api/) — The Authentication API issues OAuth2 access tokens for the Volt gateway. A POST to /oauth exchanges client_id, client_secret and username/password…
+- [Volt Account Holder Verification API](https://apis.io/apis/volt-io/volt-io-account-holder-verification-api/) — Verification services for ensuring beneficiary account ownership.
+- [Volt Accounts API](https://apis.io/apis/volt-io/volt-io-accounts-api/) — Management of accounts.
+- [Volt Aliases API](https://apis.io/apis/volt-io/volt-io-aliases-api/) — Issuance and management of account aliases for global reconciliation.
+- [Volt Named Accounts API](https://apis.io/apis/volt-io/volt-io-named-accounts-api/) — Named account order operations.
+- [Volt Sandbox API](https://apis.io/apis/volt-io/volt-io-sandbox-api/) — Operations related to sandbox operations.
+- [Volt Transactions API](https://apis.io/apis/volt-io/volt-io-transactions-api/) — Operations related to movement of funds, including payouts, settlements, and internal transactions.
+- [Volt Trusted accounts API](https://apis.io/apis/volt-io/volt-io-trusted-accounts-api/) — Operations related to trusted accounts.
 
-## APIs
+### Published properties
 
-Volt exposes an API-native developer surface at [docs.volt.io](https://docs.volt.io/), with a single production gateway host `https://gateway.volt.io` (sandbox `https://gateway.sandbox.volt.io`) and OAuth2 authentication. The documented product API family:
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-### Volt Payments API
+#### AsyncAPI (1)
 
-Global Payments API that initiates account-to-account (pay by bank) payments across open-banking and real-time schemes (UK Faster Payments, SEPA, Pix, PayTo and more), creating payments, retrieving status, and handling refunds.
+Event-driven and webhook contracts.
 
-- **Human URL:** [https://docs.volt.io/api-reference/payments](https://docs.volt.io/api-reference/payments)
-- **Base URL:** `https://gateway.volt.io`
+- [Volt Io Webhooks](https://apis.io/asyncapis/volt-io/volt-io-webhooks/)
 
-### Volt Mandates API
+#### MCP servers (1)
 
-Manages recurring account-to-account payments including variable recurring payments (VRP) and mandate lifecycle.
+Model Context Protocol servers that expose the API to agents.
 
-- **Human URL:** [https://docs.volt.io/api-reference/mandates](https://docs.volt.io/api-reference/mandates)
-- **Base URL:** `https://gateway.volt.io`
+- [volt-io-accounts](https://apis.io/servers/volt-io/volt-io-accounts/)
 
-### Volt Accounts API
+#### Agentic access (1)
 
-Powers Volt Accounts and virtual IBANs for settlement, collections, payouts and refunds — programmatic named accounts for receiving and disbursing funds.
+Which operations an agent can call, which act, and which need a human in the loop.
 
-- **Human URL:** [https://docs.volt.io/api-reference/accounts](https://docs.volt.io/api-reference/accounts)
-- **Base URL:** `https://gateway.volt.io`
+- [Volt Io Agentic Access](https://apis.io/agentic-access/volt-io/volt-io-agentic-access/)
 
-### Volt Verify API
+#### Overlays (1)
 
-Account Identification API that confirms bank account ownership/details before payment (confirmation-of-payee style checks).
+OpenAPI overlays, including conversational phrasing for each operation.
 
-- **Human URL:** [https://docs.volt.io/api-reference/verify](https://docs.volt.io/api-reference/verify)
-- **Base URL:** `https://gateway.volt.io`
+- [Volt Io Accounts Overlay](https://apis.io/overlays/volt-io/volt-io-accounts-overlay/)
 
-### Volt Reporting API
+#### Security (3)
 
-The Reporter API exposes transaction, settlement and reconciliation data across the Volt platform.
+Authentication, trust centre, and vulnerability disclosure.
 
-- **Human URL:** [https://docs.volt.io/api-reference/reporter](https://docs.volt.io/api-reference/reporter)
-- **Base URL:** `https://gateway.volt.io`
+- [Volt Io Authentication](https://apis.io/security/volt-io/volt-io-authentication/)
+- [Volt Io Domain Security](https://apis.io/security/volt-io/volt-io-domain-security/)
+- [Volt Io Vulnerability Disclosure](https://apis.io/security/volt-io/volt-io-vulnerability-disclosure/)
 
-### Volt Authentication API
+#### Plans and pricing (1)
 
-Issues OAuth2 access tokens for the gateway. A POST to `/oauth` exchanges `client_id`, `client_secret` and `username`/`password` (resource-owner password grant) for a Bearer `access_token`.
+Published plans, tiers and prices.
 
-- **Human URL:** [https://docs.volt.io/api-reference/authentication/post-oauth](https://docs.volt.io/api-reference/authentication/post-oauth)
-- **Base URL:** `https://gateway.volt.io`
+- [Volt Io Plans Pricing](https://apis.io/plans/volt-io/volt-io-plans-pricing/)
 
-## API Posture
+## Where to find this API
 
-- **Developer portal:** confirmed live — [volt.io/developers](https://volt.io/developers/) and [docs.volt.io](https://docs.volt.io/) (both HTTP 200).
-- **OpenAPI:** the API reference is OpenAPI-backed (custom Next.js, rendered server-side) but no downloadable OpenAPI/Swagger document is served at a fetchable URL — 0 specs harvested.
-- **Auth:** OAuth2 resource-owner password grant → Bearer tokens.
-- **Webhooks:** documented for asynchronous payment/account events.
-- **Home market:** United Kingdom (FCA-authorised).
-
-## Common Properties
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://volt.io/)
-- [Developer Portal](https://volt.io/developers/)
 - [Documentation](https://docs.volt.io/)
-- [API Reference](https://docs.volt.io/api-reference)
-- [Getting Started](https://docs.volt.io/get-started)
-- [Status Page](https://status.volt.io/)
-- [Blog / Content Hub](https://volt.io/content-hub/)
-- [Newsroom](https://volt.io/newsroom/)
-- [Login (Fuzebox)](https://fuzebox.volt.io/)
+- [Getting started](https://docs.volt.io/get-started)
+- [API reference](https://docs.volt.io/api-reference)
+- [Pricing](https://volt.io/pricing/)
+- [Sign up](https://docs.volt.io/onboarding)
 - [Support](https://volt.io/contact/)
-- [Terms of Service](https://volt.io/legal/terms/)
-- [Privacy Policy](https://volt.io/legal/privacy/)
-- [LinkedIn](https://www.linkedin.com/company/voltio)
+- [Blog](https://volt.io/content-hub/)
+- [Security](https://www.volt.io/.well-known/security.txt)
+- [Compliance](https://volt.io/compliance/)
+- [Terms of service](https://volt.io/legal/terms/)
+- [Privacy policy](https://volt.io/legal/privacy/)
+- [GitHub](https://github.com/volt-io)
+- [Status](https://status.volt.io/)
 
-## Maintainers
+## API Evangelist rating
 
-**FN:** Kin Lane
-**Email:** kin@apievangelist.com
+**Kin Score 41.1** — developing · rubric 0.25.0 · scored 2026-10-23
+
+| Facet | Score |
+|---|---|
+| Discoverability | 74.1 |
+| Contract quality | 57.0 |
+| Contract governance | 4.5 |
+| Operational transparency | 39.5 |
+| Developer ergonomics | 60.8 |
+| Access clarity | 13.2 |
+
+**Agent readiness 37.5** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | documented (partial credit) |
+| MCP Server | — |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | verified |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | — |
+| Event Surface Described | yes |
+| Agent Skills | derived (partial credit) |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | paginated |
+| Operation Distinctiveness | distinct |
+
+**Regulatory alignment 18.1** — Banking & Open Finance
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/volt-io/](https://apis.io/providers/volt-io/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Volt: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/volt-io/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
