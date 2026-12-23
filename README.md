@@ -107,27 +107,78 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Volt Io Agentic Access](https://apis.io/agentic-access/volt-io/volt-io-agentic-access/)
+- [Volt Agentic Access](https://apis.io/agentic-access/volt-io/volt-io-agentic-access/)
 
-#### Overlays (1)
+#### JSON Schema (21)
+
+The data models the API reads and writes.
+
+- [AccountBeneficiaryMinimalDetails](https://apis.io/schemas/volt-io/volt-io-account-beneficiary-minimal-details/)
+- [AccountCloseRequest](https://apis.io/schemas/volt-io/volt-io-account-close-request/)
+- [AccountDetails](https://apis.io/schemas/volt-io/volt-io-account-details/)
+- [AccountHolderVerificationDetails](https://apis.io/schemas/volt-io/volt-io-account-holder-verification-details/)
+- [AccountMinimalDetails](https://apis.io/schemas/volt-io/volt-io-account-minimal-details/)
+- [AliasCloseRequest](https://apis.io/schemas/volt-io/volt-io-alias-close-request/)
+- [AliasDetails](https://apis.io/schemas/volt-io/volt-io-alias-details/)
+- [AliasMinimalDetails](https://apis.io/schemas/volt-io/volt-io-alias-minimal-details/)
+- [AliasOrderDetails](https://apis.io/schemas/volt-io/volt-io-alias-order-details/)
+- [AliasesOrderRequest](https://apis.io/schemas/volt-io/volt-io-aliases-order-request/)
+- [ChangeAliasStateRequest](https://apis.io/schemas/volt-io/volt-io-change-alias-state-request/)
+- [InternalTransactionRequest](https://apis.io/schemas/volt-io/volt-io-internal-transaction-request/)
+- [NamedAccountOrderDetails](https://apis.io/schemas/volt-io/volt-io-named-account-order-details/)
+- [NamedAccountOrderRequest](https://apis.io/schemas/volt-io/volt-io-named-account-order-request/)
+- [PayoutTransactionRequest](https://apis.io/schemas/volt-io/volt-io-payout-transaction-request/)
+- [RefundTransactionRequest](https://apis.io/schemas/volt-io/volt-io-refund-transaction-request/)
+- [SettlementTransactionRequest](https://apis.io/schemas/volt-io/volt-io-settlement-transaction-request/)
+- [SimulatedIncomingTransaction](https://apis.io/schemas/volt-io/volt-io-simulated-incoming-transaction/)
+- [TransactionDetails](https://apis.io/schemas/volt-io/volt-io-transaction-details/)
+- [TransactionMinimalDetails](https://apis.io/schemas/volt-io/volt-io-transaction-minimal-details/)
+- [TrustedAccountMinimalDetails](https://apis.io/schemas/volt-io/volt-io-trusted-account-minimal-details/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Volt Io Context](https://apis.io/jsonld/volt-io/volt-io-context/)
+
+#### Overlays (8)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
-- [Volt Io Accounts Overlay](https://apis.io/overlays/volt-io/volt-io-accounts-overlay/)
+- [Volt Account Holder Verification Api Phrasing Overlay](https://apis.io/overlays/volt-io/volt-io-account-holder-verification-api-phrasing-overlay/)
+- [Volt Accounts Api Phrasing Overlay](https://apis.io/overlays/volt-io/volt-io-accounts-api-phrasing-overlay/)
+- [Volt Accounts Overlay](https://apis.io/overlays/volt-io/volt-io-accounts-overlay/)
+- [Volt Aliases Api Phrasing Overlay](https://apis.io/overlays/volt-io/volt-io-aliases-api-phrasing-overlay/)
+- [Volt Named Accounts Api Phrasing Overlay](https://apis.io/overlays/volt-io/volt-io-named-accounts-api-phrasing-overlay/)
+- [Volt Sandbox Api Phrasing Overlay](https://apis.io/overlays/volt-io/volt-io-sandbox-api-phrasing-overlay/)
+- [Volt Transactions Api Phrasing Overlay](https://apis.io/overlays/volt-io/volt-io-transactions-api-phrasing-overlay/)
+- [Volt Trusted Accounts Api Phrasing Overlay](https://apis.io/overlays/volt-io/volt-io-trusted-accounts-api-phrasing-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Volt API Rules](https://apis.io/rules/volt-io/volt-io-rules/)
 
 #### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Volt Io Authentication](https://apis.io/security/volt-io/volt-io-authentication/)
-- [Volt Io Domain Security](https://apis.io/security/volt-io/volt-io-domain-security/)
-- [Volt Io Vulnerability Disclosure](https://apis.io/security/volt-io/volt-io-vulnerability-disclosure/)
+- [Volt Authentication](https://apis.io/security/volt-io/volt-io-authentication/)
+- [Volt Domain Security](https://apis.io/security/volt-io/volt-io-domain-security/)
+- [Volt Vulnerability Disclosure](https://apis.io/security/volt-io/volt-io-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Volt Io Plans Pricing](https://apis.io/plans/volt-io/volt-io-plans-pricing/)
+- [Volt Plans Pricing](https://apis.io/plans/volt-io/volt-io-plans-pricing/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Volt Finops](https://apis.io/finops/volt-io/volt-io-finops/)
 
 ## Where to find this API
 
@@ -150,18 +201,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 41.1** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 44.5** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 74.1 |
-| Contract quality | 57.0 |
-| Contract governance | 4.5 |
-| Operational transparency | 39.5 |
+| Discoverability | 75.0 |
+| Contract quality | 58.3 |
+| Contract governance | 18.2 |
+| Operational transparency | 47.6 |
 | Developer ergonomics | 60.8 |
-| Access clarity | 13.2 |
+| Access clarity | 14.9 |
 
-**Agent readiness 37.5** — agent-ready
+**Agent readiness 43.8** — agent-native
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -171,10 +222,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | verified |
-| Error Semantics | derived (partial credit) |
-| OpenAPI Examples | partial |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | — |
-| Event Surface Described | yes |
+| Event Surface Described | verified |
 | Agent Skills | derived (partial credit) |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -186,6 +237,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | paginated |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 18.1** — Banking & Open Finance
 
